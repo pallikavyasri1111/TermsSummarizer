@@ -16,34 +16,37 @@ Lightweight frontend with HTML, CSS, and JavaScript
 
 Backend powered by Python and Flask
 
-📁 Project Structure
+## 📁 Project Structure
 
+```text
 C:.
-├───backend
-│   ├───app.py
-│   ├───requirements.txt
-│   ├───templates
-│   └───uploads
-└───frontend
-    ├───script.js
-    └───styles.css
-
+├── backend
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── templates
+│   │   └── index.html
+│   └── uploads
+│       └── sample.pdf
+└── frontend
+    ├── script.js
+    └── styles.css
+```
 🚀 Getting Started
 
 1. Clone the repository
-
+```
 git clone https://github.com/pallikavyasri1111/TermsSummarizer.git
 cd TermsSummarizer
-
+```
 2. Install dependencies
-
+```
 pip install -r backend/requirements.txt
-
+```
 3. Run the app
-
+```
 cd backend
 python app.py
-
+```
 Then open your browser and go to:
 
 http://127.0.0.1:5000
